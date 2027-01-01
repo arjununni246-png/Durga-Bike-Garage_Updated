@@ -1,0 +1,302 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Tracking &amp; Invoice — Durga Bike Garage</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5d75cdcf51323829===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-crimson': '#930D14',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'light-primary': '#6C0008',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#930D14',
+        'light-on-primary-container': '#FFFFFF',
+        'light-secondary': '#374151',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E5E7EB',
+        'light-on-secondary-container': '#1A1C1E',
+        'light-tertiary': '#003261',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#DBEAFE',
+        'light-on-tertiary-container': '#003261',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FEE2E2',
+        'light-on-error-container': '#7F1D1D',
+        'light-background': '#F8F9FA',
+        'light-on-background': '#1A1C1E',
+        'light-surface': '#F8F9FA',
+        'light-surface-dim': '#E5E7EB',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F3F4F6',
+        'light-surface-container': '#ECEEF1',
+        'light-surface-container-high': '#E2E5E9',
+        'light-surface-container-highest': '#D5D9DF',
+        'light-on-surface': '#1A1C1E',
+        'light-surface-variant': '#E5E7EB',
+        'light-on-surface-variant': '#4B5563',
+        'light-outline': '#6B7280',
+        'light-outline-variant': '#D1D5DB',
+        'light-inverse-surface': '#1A1C1E',
+        'light-inverse-on-surface': '#F8F9FA',
+        'light-inverse-primary': '#FFB3AC',
+        'dark-primary': '#FFB3AC',
+        'dark-on-primary': '#680007',
+        'dark-primary-container': '#930D14',
+        'dark-on-primary-container': '#FFEDEB',
+        'dark-secondary': '#D1D5DB',
+        'dark-on-secondary': '#1F2937',
+        'dark-secondary-container': '#374151',
+        'dark-on-secondary-container': '#F3F4F6',
+        'dark-tertiary': '#93C5FD',
+        'dark-on-tertiary': '#00315E',
+        'dark-tertiary-container': '#1E3A8A',
+        'dark-on-tertiary-container': '#DBEAFE',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#121316',
+        'dark-on-background': '#F3F4F6',
+        'dark-surface': '#121316',
+        'dark-surface-dim': '#121316',
+        'dark-surface-bright': '#2A2D32',
+        'dark-surface-container-lowest': '#0C0D0F',
+        'dark-surface-container-low': '#1A1C20',
+        'dark-surface-container': '#212429',
+        'dark-surface-container-high': '#2B2E35',
+        'dark-surface-container-highest': '#363A42',
+        'dark-on-surface': '#F3F4F6',
+        'dark-surface-variant': '#374151',
+        'dark-on-surface-variant': '#A5ACB6',
+        'dark-outline': '#9CA3AF',
+        'dark-outline-variant': '#374151',
+        'dark-inverse-surface': '#F3F4F6',
+        'dark-inverse-on-surface': '#1A1C1E',
+        'dark-inverse-primary': '#930D14',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '20px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Chakra Petch"', 'sans-serif'],
+        'headline': ['"Chakra Petch"', 'sans-serif'],
+        'title': ['"Chakra Petch"', 'sans-serif'],
+        'body': ['"Work Sans"', 'sans-serif'],
+        'label': ['"Work Sans"', 'sans-serif'],
+        'mono': ['"Space Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['24px', { lineHeight: '30px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '700' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&amp;family=Work+Sans:wght@400;600&amp;family=Space+Mono:wght@400;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen max-w-[390px] mx-auto bg-light-surface flex flex-col pb-24">
+    <!-- Customer Web-Link Header -->
+    <header class="bg-light-surface-container-lowest border-b border-light-outline-variant px-page-margin py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAbUIEyPP2eCGQdMb7aY7MmnjwJYty4PfbQVmZmgB2RdvdZayxIw7kzzvH3gynpTn32zewC2DOfYK9sixVkcVu4GCJaYDGD13-7ZdUgLMjG8daLg21ORXvJtKxrpGooI4fyVjHtDCrMUn2iHcsGEPxMQWzuNAriTUcUhijO-C89ZCQaX0IsI9qPoscTpEyWU_KZgfacRk8cTWfiHnpfGCPvumKZKlGv1zcRFNU8AXehPesKAIHXGs_TsuY" alt="Durga Bike Garage" class="w-10 h-10 rounded-full object-cover border border-light-outline-variant" data-stitch-original-src="04c01a2b34d7da68===../../uploads/whatsapp-image-2027-01-01-at-13-01-36-07e6f7.jpg">
+        <div class="flex flex-col">
+          <span class="font-headline text-title-md text-light-on-surface leading-tight" data-design-text-token="title-md">Durga Bike Garage</span>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">Job #DBG-1042</span>
+        </div>
+      </div>
+      <span data-component-id="badge-status-success" data-component-type="badge" data-component-variant="success" role="status" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-success-container text-on-success-container font-body text-label-sm">
+        <span data-design-text-token="label-sm">Ready for Pickup</span>
+      </span>
+    </header>
+
+    <main class="p-page-margin flex flex-col gap-section">
+      <!-- Vehicle & Approx Completion Banner -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-start justify-between gap-gutter-sm">
+          <div class="flex flex-col gap-gutter-xs">
+            <h1 class="font-headline text-headline-md text-light-on-surface text-balance" data-design-text-token="headline-md">Royal Enfield Classic 350</h1>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Customer: Rajesh Kumar</p>
+          </div>
+          <span class="px-gutter-sm py-gutter-xs rounded-sm bg-light-surface-container font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">KA 05 MJ 4821</span>
+        </div>
+
+        <div class="rounded-md bg-success-container p-gutter-md flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-on-success-container shrink-0" aria-hidden="true">check_circle</span>
+          <div class="flex flex-col">
+            <span class="font-body text-label-md text-on-success-container" data-design-text-token="label-md">Service Completed • Ready for Pickup</span>
+            <span class="font-body text-body-sm text-on-success-container" data-design-text-token="body-sm">Approx. Ready was Today, 5:30 PM (Finished 5:10 PM)</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Live Service Progress Stepper -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Live Service Status</h2>
+        <ol class="flex flex-col gap-gutter-md">
+          <li class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Bike Received &amp; Inspected</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">09:30 AM</span>
+          </li>
+          <li class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Service &amp; Parts Replaced</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">03:45 PM</span>
+          </li>
+          <li class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Test Ride &amp; Foam Wash</span>
+            </div>
+            <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">04:50 PM</span>
+          </li>
+          <li class="flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="material-symbols-outlined text-[20px] text-success" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">check_circle</span>
+              <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Invoice Generated</span>
+            </div>
+            <span class="font-mono text-mono-sm text-success tabular-nums" data-design-text-token="mono-sm">05:10 PM</span>
+          </li>
+        </ol>
+      </section>
+
+      <!-- Itemized Invoice & Download Link -->
+      <section class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Service Invoice Summary</h2>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">INV-2027-1042</span>
+        </div>
+
+        <div class="flex items-center justify-between gap-gutter-sm rounded-md bg-light-surface-container-low px-gutter-md py-gutter-sm">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-[16px] text-light-on-surface-variant" aria-hidden="true">engineering</span>
+            <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Serviced by</span>
+          </div>
+          <span class="font-body text-label-md text-light-on-surface" data-design-text-token="label-md">Vikram S.</span>
+        </div>
+
+        <div class="flex flex-col gap-gutter-sm divide-y divide-light-outline-variant">
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-xs">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">General Service &amp; Checkup</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">₹850</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Motul 10W40 Engine Oil</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">₹720</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Rear Brake Pad Replacement</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">₹680</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm">
+            <span class="font-body text-body-md text-light-on-surface" data-design-text-token="body-md">Chain Lube &amp; Foam Wash</span>
+            <span class="font-mono text-mono-sm text-light-on-surface tabular-nums" data-design-text-token="mono-sm">₹200</span>
+          </div>
+          <div class="flex items-center justify-between gap-gutter-sm pt-gutter-md">
+            <span class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Total Payable</span>
+            <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">₹2,450</span>
+          </div>
+        </div>
+
+        <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" onclick="showCustToast(&#39;Downloading Invoice_DBG_1042.pdf...&#39;)" class="w-full inline-flex items-center justify-center gap-gutter-sm px-gutter-xl py-gutter-md rounded-full bg-light-primary text-light-on-primary font-body text-label-lg hover:bg-light-primary-container">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">download</span>
+          <span data-design-text-token="label-lg">Download Invoice (PDF)</span>
+        </button>
+      </section>
+
+      <!-- Scan & Pay QR Code -->
+      <section aria-label="Pay via QR Code" class="rounded-lg bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-title-md text-light-on-surface" data-design-text-token="title-md">Scan &amp; Pay</h2>
+          <span class="font-headline text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">₹2,450</span>
+        </div>
+        <div class="rounded-md bg-light-surface-container-low p-gutter-md flex items-center justify-center">
+          <div class="rounded-md bg-light-surface-container-lowest border border-light-outline-variant p-gutter-sm">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCDAl7hE-KlqlzoEP0VIQUXrO1C_e8mLXQlEYK0nMkVW8FYq258VXGpD8aiTRJZVgDm7YjWBVss9nIOuBRyBVNCmR8jP-9UN_KpUKPReqIiPgcj-t8hTZYUmWphrcF3eQg3_1K6sHh-0RWm_BhipPqWQ8n6Bu35xf_HXsMxxuiy3UsMxSNsOipVsq7BzDUG6gwn2QkZxR2ezDkF2DuwuGULp_6fu7xTUOigHMx35nNsqiliZw" alt="Payment QR code" class="w-40 h-40 object-contain" data-stitch-original-src="a93b5391fb073186===../../images/payment-qr.png">
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Toast -->
+    <div id="cust-toast" hidden class="fixed bottom-6 left-1/2 -translate-x-1/2 max-w-[358px] w-full rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-gutter-lg py-gutter-md shadow-md flex items-center justify-between gap-gutter-sm z-50">
+      <span id="cust-toast-msg" class="font-body text-body-sm" data-design-text-token="body-sm"></span>
+      <button type="button" onclick="document.getElementById(&#39;cust-toast&#39;).hidden=true" class="text-light-inverse-primary font-body text-label-sm">OK</button>
+    </div>
+  </div>
+
+  <script>
+    function showCustToast(msg) {
+      const toast = document.getElementById('cust-toast');
+      document.getElementById('cust-toast-msg').textContent = msg;
+      toast.hidden = false;
+      setTimeout(() => { toast.hidden = true; }, 3200);
+    }
+  </script>
+
+
+</body></html>

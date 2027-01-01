@@ -1,0 +1,6 @@
+{
+  "name": "Durga Garage",
+  "description": "Multi-brand two-wheeler service, repair intake, live customer tracking, invoicing, expenses, profit tracker, and role-based workshop portal for Durga Bike Garage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

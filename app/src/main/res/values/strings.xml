@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Durga Garage</string>
+    <string name="garage_full_name">Durga Bike Garage</string>
+    <string name="garage_tagline">Multi-Brand 2W Service &amp; Repair Portal</string>
+    <string name="cd_garage_logo">Durga Bike Garage Logo</string>
+    <string name="cd_payment_qr">Payment QR code</string>
+    <string name="cd_back">Back</string>
+    <string name="cd_toggle_password">Toggle password visibility</string>
+    <string name="cd_sign_out">Switch role or sign out</string>
+    <string name="cd_refresh">Refresh live updates</string>
+    <string name="cd_bill_photo">Bill receipt photo</string>
+</resources>
